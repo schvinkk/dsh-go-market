@@ -1,7 +1,7 @@
 # DSH Go 插件市场
 
-> **中：** DSH Go 插件市场，维护锁定版本的插件目录与静态检查结果，供 DSH Go 插件市场安装入口使用。
-> **英：** DSH Go plugin market: maintains locked-version plugin directory and static scan results for DSH Go plugin market installation entry.
+> DSH Go 插件市场，维护锁定版本的插件目录与静态检查结果，供 DSH Go 插件市场安装入口使用。
+> DSH Go plugin market: maintains locked-version plugin directory and static scan results for DSH Go plugin market installation entry.
 
 ---
 
