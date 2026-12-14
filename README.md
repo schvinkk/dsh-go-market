@@ -1,5 +1,12 @@
 # DSH Go 插件市场
 
+> **中：** DSH Go 插件市场，维护锁定版本的插件目录与静态检查结果，供 DSH Go 插件市场安装入口使用。
+> **英：** DSH Go plugin market: maintains locked-version plugin directory and static scan results for DSH Go plugin market installation entry.
+
+---
+
+# DSH Go 插件市场
+
 这是待拆出到公开仓库 `ccch1mneyyy/dsh-go-market` 的完整目录。安装入口是 DSH Go 的插件市场；本仓库只维护锁定版本的目录与静态检查结果，不托管或执行插件代码。
 
 发布产物：`index.json` 使用 DSH 格式 1，`dsh-go.json` 使用 DSH Go sidecar schema 1，`audit.json` 保留本次结构化扫描证据。Worker 对外提供 `https://go.dshtui.com/market/`，分享页为 `https://go.dshtui.com/p/<encodeURIComponent(包名)>`。
